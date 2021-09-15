@@ -1,4 +1,4 @@
-## CMS Resource request workflow
+## CMS resource request workflow
 
 ![product-graph](https://user-images.githubusercontent.com/7603566/133490449-29b11ae0-b7e8-41a0-8ba4-2f0412a06a08.png)
 
